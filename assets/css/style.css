@@ -60,6 +60,10 @@ body {
     border: 1px solid #c5a880;
 }
 
+.btn-create{
+    background-color: #1a535c;
+}
+
 /* Ajuste del contenido para que no quede pegado al navbar */
 .main-content {
     padding-top: 50px;
@@ -74,4 +78,36 @@ body {
     border: 1px solid #d4a373;
     max-width: 480px;
     margin: auto;
+}
+
+/* --- ESTILOS DEL FOOTER ESTILIZADO --- */
+.small-footer {
+    border-top: 1px solid rgba(197, 168, 128, 0.3); /* Línea dorada tenue */
+    background: rgba(255, 255, 255, 0.7); /* Fondo semi-transparente */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    font-size: 0.85rem;
+}
+
+.programmer-name {
+    color: var(--primary-dark-teal); /* Color teal del programador */
+}
+
+.footer-link {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: var(--accent-gold); /* Color dorado al pasar el ratón */
+}
+
+.footer-link i {
+    color: var(--accent-gold); /* Iconos de color dorado */
+}
+
+.x-small {
+    font-size: 0.75rem;
+    color: #888;
 }
