@@ -1,0 +1,187 @@
+/* --- VARIABLES MODERNAS --- */
+:root {
+    --primary-teal: #1a535c;
+    --accent-gold: #c5a880;
+    --glass-bg: rgba(255, 255, 255, 0.90); /* Ligeramente más opaco para leer mejor */
+    --input-bg: #f3f6f9;
+}
+
+/* --- LAYOUT GLOBAL (Sticky Footer y Fondo) --- */
+
+html {
+    background-color: transparent !important; /* Quitamos el fondo blanco de Bulma */
+}
+
+body {
+    min-height: 100vh; /* Cambiamos height: 100% por min-height: 100vh */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, rgba(26, 83, 92, 0.85), rgba(197, 168, 128, 0.85)), 
+                url('../img/fondo.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- NAVBAR --- */
+.custom-navbar {
+    background-color: rgba(255, 255, 255, 0.98) !important;
+    border-bottom: 2px solid var(--accent-gold);
+    padding: 0.8rem 0; /* Aumentamos ligeramente el espacio vertical */
+    min-height: 5rem; /* Asegura un tamaño consistente */
+}
+.logo-text {
+    font-weight: 800;
+    color: var(--primary-teal);
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: var(--primary-teal);
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #444 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--accent-gold) !important;
+}
+
+.nav-separator {
+    color: #ccc;
+    margin: 0 10px;
+}
+
+.btn-login-pill {
+    background-color: var(--primary-teal) !important;
+    color: white !important;
+    border-radius: 50px !important;
+    border: 1px solid var(--accent-gold) !important;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-login-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(26, 83, 92, 0.2);
+}
+
+/* --- CONTENEDOR PRINCIPAL (Centrado perfecto) --- */
+.main-content {
+    flex: 1; /* Esto empuja al footer hacia abajo */
+    display: flex;
+    align-items: center; /* Centra la tarjeta verticalmente */
+    padding: 3rem 1rem;
+}
+
+/* --- TARJETA MODERNIZADA --- */
+.registration-card-modern {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 25px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.modern-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary-teal);
+    letter-spacing: -0.5px;
+}
+
+.accent-line {
+    width: 40px;
+    height: 4px;
+    background: var(--accent-gold);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* --- FORMULARIO Y ESPACIOS --- */
+.custom-label {
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #555 !important;
+    margin-bottom: 0.5rem !important;
+    padding-left: 0.8rem; /* Sangría sutil para alinear con el input redondeado */
+}
+
+/* Altura fija en vez de padding excesivo para no romper los iconos */
+.input.is-modern {
+    background-color: var(--input-bg);
+    border: 2px solid transparent;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.03);
+    height: 3.2rem; 
+    transition: all 0.3s ease;
+}
+
+.input.is-modern:focus {
+    background-color: #fff;
+    border-color: var(--accent-gold);
+    box-shadow: 0 10px 15px -3px rgba(197, 168, 128, 0.2);
+}
+
+/* Alinear iconos verticalmente con la nueva altura del input */
+.control.has-icons-left .icon.is-left, 
+.control.has-icons-right .icon.is-right {
+    height: 3.2rem; 
+    color: var(--primary-teal);
+}
+
+/* --- BOTÓN DE ACCIÓN --- */
+.button.is-modern-action {
+    background: linear-gradient(135deg, var(--primary-teal), #2d7a85);
+    color: white !important;
+    height: 3.5rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: none;
+    box-shadow: 0 10px 20px rgba(26, 83, 92, 0.25);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s;
+    margin-top: 1rem;
+}
+
+.button.is-modern-action:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(26, 83, 92, 0.35);
+}
+
+/* --- FOOTER FLOTANTE --- */
+.small-footer {
+    /* Fondo oscuro semi-transparente (Teal muy oscuro) para máxima lectura */
+    background: rgba(15, 35, 40, 0.85) !important; 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(197, 168, 128, 0.4) !important;
+    padding: 1.2rem 0 !important; /* Hacemos el footer más delgado */
+    margin-top: auto;
+}
+
+.small-footer .footer-link, 
+.small-footer p, 
+.small-footer .x-small {
+    color: rgba(255, 255, 255, 0.85) !important; /* Texto claro */
+}
+
+.small-footer .programmer-name {
+    color: var(--accent-gold) !important; /* Tu nombre resalta en dorado */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.small-footer .footer-link:hover {
+    color: var(--accent-gold) !important;
+    text-shadow: 0 0 8px rgba(197, 168, 128, 0.5); /* Resplandor al pasar el mouse */
+}
+
+.small-footer .nav-separator {
+    color: rgba(255, 255, 255, 0.3) !important; /* Separadores más sutiles */
+}

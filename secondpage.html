@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario - Mi Web</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles2.css">
+</head>
+
+<body>
+    <nav class="navbar custom-navbar" role="navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="#">
+                    <i class="fas fa-cube logo-icon"></i>
+                    <span class="logo-text ml-2">MI WEB</span>
+                </a>
+                <a role="button" class="navbar-burger" data-target="navMenu">
+                    <span></span><span></span><span></span>
+                </a>
+            </div>
+
+            <div id="navMenu" class="navbar-menu">
+                <div class="navbar-end is-flex-desktop" style="align-items: center; width: 100%;">
+                    <div class="is-flex-desktop m-auto">
+                        <a class="navbar-item nav-link" href="#">Inicio</a>
+                        <span class="nav-separator is-hidden-touch">|</span>
+                        <a class="navbar-item nav-link" href="#">Características</a>
+                        <span class="nav-separator is-hidden-touch">|</span>
+                        <a class="navbar-item nav-link" href="#">Contacto</a>
+                    </div>
+                    <a href="#" class="button btn-login-pill">Iniciar Sesión</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+    <div class="container">
+        <div class="columns is-centered">
+            <div class="column is-5-desktop is-10-tablet">
+                <div class="card registration-card-modern">
+                    <div class="card-content p-6">
+                        <header class="has-text-centered mb-5">
+                            <h2 class="modern-title">Registro de Nuevo Usuario</h2>
+                            <p class="subtitle is-7 has-text-grey mt-2">Completa tus datos para crear tu cuenta rápidamente.</p>
+                            <div class="accent-line mx-auto"></div>
+                        </header>
+
+                        <form>
+                            <div class="field mb-4">
+                                <label class="label custom-label">Nombres y Apellidos</label>
+                                <div class="control has-icons-left">
+                                    <input class="input is-modern is-rounded" type="text" placeholder="Juan Pérez">
+                                    <span class="icon is-left"><i class="fa-regular fa-user"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field mb-4">
+                                <label class="label custom-label">Correo Electrónico</label>
+                                <div class="control has-icons-left">
+                                    <input class="input is-modern is-rounded" type="email" placeholder="juan.perez@email.com">
+                                    <span class="icon is-left"><i class="fa-regular fa-envelope"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field mb-4">
+                                <label class="label custom-label">Teléfono Móvil</label>
+                                <div class="control has-icons-left">
+                                    <input class="input is-modern is-rounded" type="text" placeholder="+1 (555) 123-4567">
+                                    <span class="icon is-left"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field mb-4">
+                                <label class="label custom-label">Contraseña</label>
+                                <div class="control has-icons-left has-icons-right">
+                                    <input class="input is-modern is-rounded" type="password" placeholder="••••••••••••">
+                                    <span class="icon is-left"><i class="fa-solid fa-lock"></i></span>
+                                    <span class="icon is-right is-clickable"><i class="fa-regular fa-eye"></i></span>
+                                </div>
+                            </div>
+
+                            <div class="field mb-5">
+                                <label class="label custom-label">Confirmar Contraseña</label>
+                                <div class="control has-icons-left has-icons-right">
+                                    <input class="input is-modern is-rounded" type="password" placeholder="••••••••••••">
+                                    <span class="icon is-left"><i class="fa-solid fa-lock"></i></span>
+                                    <span class="icon is-right is-clickable"><i class="fa-regular fa-eye"></i></span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="button is-modern-action is-fullwidth is-rounded py-5">
+                                Crear Cuenta
+                            </button>
+
+                            <p class="has-text-centered is-size-7 mt-5">
+                                ¿Ya tienes cuenta? <a href="#" class="has-text-weight-bold has-text-dark is-underlined">Inicia sesión aquí</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer class="footer small-footer">
+        <div class="container has-text-centered">
+            <p class="mb-2">
+                Diseño y Desarrollo por: <span class="programmer-name">Angello Pickering</span>
+            </p>
+            <div class="is-flex is-justify-content-center" style="gap: 1rem;">
+                <a href="#" class="footer-link"><i class="fa-brands fa-github"></i> Github</a>
+                <span class="nav-separator">|</span>
+                <a href="https://www.linkedin.com/in/pickeringx11/" target="_blank" class="footer-link">
+                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                </a>
+                <span class="nav-separator">|</span>
+                <a href="https://www.xpickering.site/portfolio/" target="_blank" class="footer-link">
+                    <i class="fa-solid fa-briefcase"></i> Portafolio
+                </a>
+            </div>
+            <p class="x-small mt-2">&copy; 2026 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script>
+        // Hamburguesa funcional
+        document.querySelector('.navbar-burger').addEventListener('click', function() {
+            this.classList.toggle('is-active');
+            document.getElementById('navMenu').classList.toggle('is-active');
+        });
+    </script>
+</body>
+</html>
