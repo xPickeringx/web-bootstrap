@@ -44,6 +44,7 @@ body {
 .nav-link {
     color: #444 !important;
     font-weight: 500;
+    align-content: center;
 }
 
 .nav-link:hover {
@@ -53,6 +54,7 @@ body {
 .nav-separator {
     color: #ccc;
     margin: 0 10px;
+    align-content: center;
 }
 
 .btn-login-pill {
